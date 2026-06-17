@@ -6,6 +6,9 @@
 
 ***
 
+:back: :house: [**Back to the Main UA AI Campus Champions Wiki**](https://github.com/UA-AI2S/AI-Champions/wiki)
+
+
 **Please update your information and progress on the UA AI Campus Champions Summer 2026 program.** 
 
 **(Edit, and save page)** 
@@ -46,7 +49,7 @@
 <br> :point_right: [**Emojis table**](https://gist.github.com/rxaviers/7360908)
 
 
-[**Back to the Main UA AI Campus Champions Wiki](https://github.com/UA-AI2S/AI-Champions/wiki)
+:back: :house: [**Back to the Main UA AI Campus Champions Wiki**](https://github.com/UA-AI2S/AI-Champions/wiki)
 
 
 
