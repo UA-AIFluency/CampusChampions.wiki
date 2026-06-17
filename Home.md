@@ -1,1 +1,2 @@
-**Go back to the [Main AI Campus Champions wiki!](https://github.com/UA-AI2S/AI-Champions/wiki)**
+
+:back: :house: [**Back to the Main UA AI Campus Champions Wiki**](https://github.com/UA-AI2S/AI-Champions/wiki)
