@@ -46,7 +46,7 @@
 <br> :point_right: [**Emojis table**](https://gist.github.com/rxaviers/7360908)
 
 
-
+[**Back to the Main UA AI Campus Champions Wiki](https://github.com/UA-AI2S/AI-Champions/wiki)
 
 
 
