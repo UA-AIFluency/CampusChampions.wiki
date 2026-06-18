@@ -39,7 +39,7 @@ Answer:
 | **Fine-tuning** | |
 | **In-context learning** | | 
 | **Emergence** | | 
-| **Homogeneization** | | 
+| **Homogenization** | | 
 
 ## Notes from Reading 2
 
