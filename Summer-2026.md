@@ -24,7 +24,7 @@
 | 6 | Elias  Ortega |  |   |   |    |   |    |   |   |
 | 7 | Gina  Jones |  |   |   |    |   |    |   |   |
 | 8 | Grant Batchelder |  |   |   |    |   |    |   |   |
-| 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ |   |   |    |   |    |   |   |
+| 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  |   |    |   |    |   |   |
 | 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
 | 11 | Jerry Ford |  |   |   |    |   |    |   |   |
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
