@@ -36,7 +36,7 @@
 | 18 | Margie Arnett |  |   |   |    |   |    |   |   | 
 | 19 | Patrick  Maes |  |   |   |    |   |    |   |   |
 | 20 | Priscila Ledezma |  |   |   |    |   |    |   |   |
-| 21 | Randi Weinstein |  |   |   |    |   |    |   |   |
+| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions |   |   |    |   |    |   |   |
 | 22 | Rey  Granillo |  |   |   |    |   |    |   |   |
 | 23| Rivka Fidel |   |   |   |    |   |    |   |   |
 | 24  | Rozhin Yasaei |  |   |   |    |   |    |   |   |
