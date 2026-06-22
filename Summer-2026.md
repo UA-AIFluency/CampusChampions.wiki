@@ -1,4 +1,4 @@
-## Participants' progress page
+````## Participants' progress page
 
 <p><img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1000>
 
@@ -29,7 +29,7 @@
 | 11 | Jerry Ford |  |   |   |    |   |    |   |   |
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
 | 13 | Kathleen 'Katy' Prudic |  |   |   |    |   |    |   |   |
-| 14 | Kristen Chorba |   |   |   |    |   |    |   |   |
+| 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |   |    |   |    |   |   |
 | 15 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
 | 16 | Liang  Zhang |  |   |   |    |   |    |   |   |
 | 17 | Lin  Zhang |  |   |   |    |   |    |   |   |
