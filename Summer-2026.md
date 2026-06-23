@@ -28,7 +28,7 @@
 | 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
 | 11 | Jerry Ford |  |   |   |    |   |    |   |   |
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
-| 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026  |[Module1](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations)|   |    |   |    |   |   |
+| 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026  |[Module 1](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations)|   |    |   |    |   |   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |   |    |   |    |   |   |
 | 15 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
 | 16 | Liang  Zhang |  |   |   |    |   |    |   |   |
