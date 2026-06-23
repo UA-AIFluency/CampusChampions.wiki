@@ -11,6 +11,8 @@
 
 **Please update your information and progress on the UA AI Campus Champions Summer 2026 program.** 
 
+:information_source: **You need to provide your Github account name in the [Discussion forum](https://github.com/UA-AI2S/AI-Champions/discussions/4) to have permission to edit this page**
+
 **(Edit, and save page)** 
 
 | # | Name | Your Github repo URL | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project URL |
