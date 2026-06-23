@@ -28,7 +28,7 @@
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:|   |    |   |    |   |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  |   |    |   |    |   |   |
 | 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
-| 11 | Jerry Ford |  |   |   |    |   |    |   |   |
+| 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
 | 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026  |[My Wiki](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations)|   |    |   |    |   |   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |   |    |   |    |   |   |
