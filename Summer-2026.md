@@ -22,7 +22,7 @@
 | 4 | Daniel  Johnson |  |   |   |    |   |    |   |   |
 | 5  | Deb Gorombei |  |   |   |    |   |    |   |   |
 | 6 | Elias  Ortega |  |   |   |    |   |    |   |   |
-| 7 | Gina  Jones |  |   |   |    |   |    |   |   |
+| 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions |:white_check_mark:   |   |    |   |    |   |   |
 | 8 | Grant Batchelder |  |   |   |    |   |    |   |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  |   |    |   |    |   |   |
 | 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
