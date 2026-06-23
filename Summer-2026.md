@@ -20,7 +20,7 @@
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: |  |  |   | :construction:  | 
 | 1 | Adam  Ragan Amodeo |  |   |   |    |   |    |   |   |
 | 2 | Aneta Kielar |  |   |   |    |   |    |   |   |
-| 3 | Brett Ratchford |   |   |   |    |   |    |   |   |
+| 3 | Brett Ratchford | https://github.com/Brett-Ratchford/AICampusChampion  | :white_check_mark:  |   |    |   |    |   |   |
 | 4 | Daniel  Johnson |  |   |   |    |   |    |   |   |
 | 5  | Deb Gorombei |  |   |   |    |   |    |   |   |
 | 6 | Elias  Ortega |  |   |   |    |   |    |   |   |
