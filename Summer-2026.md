@@ -28,7 +28,7 @@
 | 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
 | 11 | Jerry Ford |  |   |   |    |   |    |   |   |
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
-| 13 | Kathleen 'Katy' Prudic |  |   |   |    |   |    |   |   |
+| 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026  |   |   |    |   |    |   |   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |   |    |   |    |   |   |
 | 15 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
 | 16 | Liang  Zhang |  |   |   |    |   |    |   |   |
