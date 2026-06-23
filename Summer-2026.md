@@ -22,7 +22,7 @@
 | 2 | Aneta Kielar |  |   |   |    |   |    |   |   |
 | 3 | Brett Ratchford | https://github.com/Brett-Ratchford/AICampusChampion  | :white_check_mark:  |   |    |   |    |   |   |
 | 4 | Daniel  Johnson |  |   |   |    |   |    |   |   |
-| 5  | Deb Gorombei | [ |   |   |    |   |    |   |](https://github.com/dgorombei)   |
+| 5  | Deb Gorombei [| [ |   |   |    |   |    |   |](https://github.com/dgorombei)   |](https://github.com/dgorombei)
 | 6 | Elias  Ortega |  |   |   |    |   |    |   |   |
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions |:white_check_mark:   |  :construction: |    |   |    |   | :construction:  |
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:|   |    |   |    |   |   |
