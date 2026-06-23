@@ -38,10 +38,10 @@
 | 20 | Priscila Ledezma |  |   |   |    |   |    |   |   |
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark:  |   |    |   |    |   |   |
 | 22 | Rey  Granillo |  |   |   |    |   |    |   |   |
-| 23| Rivka Fidel |   |   |   |    |   |    |   |   |
+| 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  | :white_check_mark:  |   |    |   |    |   |   |
 | 24  | Rozhin Yasaei |  |   |   |    |   |    |   |   |
 | 25 | SaiRupa (Rupa)  Murali |  |   |   |    |   |    |   |   |
-| 26 | Sam  Rathke |   |   |   |    |   |    |   |   |
+| 26 | Sam  Rathke | https://github.com/SamR-AZ/AI_Campus_Champions   | :white_check_mark:  |   |    |   |    |   |   |
 | 27 | Teresa Cortéz |   |   |   |    |   |    |   |   |
 
 
