@@ -35,7 +35,7 @@
 | 15 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
 | 16 | Liang  Zhang |  |   |   |    |   |    |   |   |
 | 17 | Lin  Zhang |  |   |   |    |   |    |   |   |
-| 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions |  :white_check_mark:   |   |    |   |    |   |   | 
+| 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions |  :white_check_mark:   | :hourglass_flowing_sand:  |  :x:  |   |    |   |   | 
 | 19 | Patrick  Maes |  |   |   |    |   |    |   |   |
 | 20 | Priscila Ledezma |  |   |   |    |   |    |   |   |
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark:  |   |    |   |    |   |   |
