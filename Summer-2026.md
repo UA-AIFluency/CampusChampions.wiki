@@ -27,7 +27,7 @@
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki |:white_check_mark:   |  :construction: |    |   |    |   | :construction:  |
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:|   |    |   |    |   |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  |   |    |   |    |   |   |
-| 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
+| 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki |  :white_check_mark: |   |    |   |    |   |   |
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki | :white_check_mark:  |   |    |   |    |   |   |
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
 | 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026  |[My Wiki](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations)|   |    |   |    |   |   |
