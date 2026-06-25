@@ -36,7 +36,7 @@
 | 16 | Liang  Zhang |  |   |   |    |   |    |   |   |
 | 17 | Lin  Zhang |  |   |   |    |   |    |   |   |
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions |  :white_check_mark:   | :hourglass_flowing_sand:  |  :x:  |   |    |   |   | 
-| 19 | Patrick  Maes | https://github.com/pwmaes123/AICampusChampions |   |   |    |   |    |   |   |
+| 19 | Patrick  Maes | https://github.com/pwmaes123/AICampusChampions | :white_check_mark:  |  :hourglass_flowing_sand: | :x:   | :x:  | :x:   | :x:   |   |
 | 20 | Priscila Ledezma |  |   |   |    |   |    |   |   |
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark:  |   |    |   |    |   |   |
 | 22 | Rey  Granillo |  |   |   |    |   |    |   |   |
