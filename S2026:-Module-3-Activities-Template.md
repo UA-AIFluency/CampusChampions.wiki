@@ -1,3 +1,14 @@
+## A template to be copied to your Github wiki and filled out along your activities of Module 2. 
+
+**Please feel free to customize it.**
+
+<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
+
+**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
+
+***
+
+
 ## AI for Productivity — Practical Integration in Academic Work
 
 
@@ -9,14 +20,6 @@
 * Confirm your [institution's current AI use guidance](https://responsibleai.arizona.edu/ai-arizona/ai-guidelines-principles) — have the URL or document title ready.
 * Download or bookmark a diagramming tool for Task 4's workflow sketch (same tools as Module 1).
 * Have the Module 3 [Scenario Set from the course platform](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md) — four scenarios for Task 3.
-
-### Learning Objectives for This Module
-1. Audit five recurring professional tasks for AI integration potential using a structured multi-dimensional matrix.
-2. Complete one real work task using AI with full documentation of prompts, outputs, edits,time, and quality.
-3. Apply a disclosure reasoning framework to four academic integrity scenarios using institutional and other academic policy references.
-4. Design a personal AI workflow for one task that includes input classification, prompt strategy, verification checkpoint, and disclosure decision.
-5. Interpret the Noy & Zhang (2023) and Dell'Acqua et al. (2023) findings in the context of your own workflow documentation.
-
 
 ***
 
@@ -243,5 +246,4 @@ reference practice AI Champions use.
 
 ***
 
-Created: 06/10/2026 (C. Lizárraga) <br>
-Updated: 06/24/2026 (C. Lizárraga) 
+Created: 06/10/2026 
