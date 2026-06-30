@@ -1,4 +1,4 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 2. 
+## A template to be copied to your Github wiki and filled out along your activities of Module 3. 
 
 **Please feel free to customize it.**
 
