@@ -23,7 +23,7 @@
 | 3 | Brett Ratchford | https://github.com/Brett-Ratchford/AICampusChampion  | :white_check_mark: |   |    |   |    |   |   |
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |   | :x: |[[| [ |
 | 5  | Deb Gorombei | https://github.com/dgorombei :white_check_mark:  |   |    |   |    |   |   |
-| 6 | Elias  Ortega |  |   |   |    |   |    |   |   |
+| 6 | Elias  Ortega | https://github.com/eliasortega-glitch |  :+1: |:+1:   |    |   |    |   |   |
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki |:white_check_mark:| :white_check_mark:|:construction:|   |    |   | :construction:  |
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:| :white_check_mark: |    |   |    |   |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  |   |    |   |    |   |   |
