@@ -30,7 +30,7 @@
 | 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki |  :white_check_mark: |   |    |   |    |   |   |
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki | :white_check_mark:  |   |    |   |    |   |   |
 | 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
-| 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026  |[My Wiki](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations)|   |    |   |    |   |   |
+| 13 | Kathleen 'Katy' Prudic |https://github.com/klprudic/AICampusChampions2026 | [M1](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations):white_check_mark: | [M2](https://github.com/klprudic/AICampusChampions2026/wiki/Module-2-%E2%80%90-Generative-AI):hourglass_flowing_sand: | [M3](https://github.com/klprudic/AICampusChampions2026/wiki/Module-3-%E2%80%90-AI-For-Productivity):construction: | [M4](https://github.com/klprudic/AICampusChampions2026/wiki/Module-4-%E2%80%90-Critical-Thinking-About-AI):bricks: | [M5](https://github.com/klprudic/AICampusChampions2026/wiki/Module-5-%E2%80%90-AI-Governance):soon: | [M6](https://github.com/klprudic/AICampusChampions2026/wiki/Module-6-%E2%80%90-AI-Campus-Champion-Project):art:|   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |   |    |   |    |   |   |
 | 15 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions | :white_check_mark: | :hourglass_flowing_sand:  |    |   |    |   |   |
