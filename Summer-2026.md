@@ -27,7 +27,7 @@
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki |:white_check_mark:| :white_check_mark:|:white_check_mark:|:construction:|    |   | :construction:|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:| :white_check_mark: |    |   |    |   |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  |   |    |   |    |   |   |
-| 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki |  :white_check_mark: |   |    |   |    |   |   |
+| 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki |  :white_check_mark: |  :hourglass_flowing_sand: |    |   |    |   |   |
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki | :white_check_mark:  | :white_check_mark:  |    |   |    |   |   |
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |  ✔️  |  ✔️  |    |   |    |   |   |
 | 13 | Katy Prudic |https://github.com/klprudic/AICampusChampions2026 | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations) | [:hammer_and_wrench:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-2-%E2%80%90-Generative-AI) | [:construction:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-3-%E2%80%90-AI-For-Productivity) | [:construction:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-4-%E2%80%90-Critical-Thinking-About-AI) | [:construction:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-5-%E2%80%90-AI-Governance) | [:art:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-6-%E2%80%90-AI-Campus-Champion-Project)|   |
