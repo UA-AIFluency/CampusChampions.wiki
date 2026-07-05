@@ -38,7 +38,7 @@
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions |  :white_check_mark:   | :hourglass_flowing_sand:  |  :x:  |   |    |   |   | 
 | 19 | Patrick  Maes | https://github.com/pwmaes123/AICampusChampions | :white_check_mark:  |  :hourglass_flowing_sand: | :x:   | :x:  | :x:   | :x:   |   |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort.git | :white_check_mark:  | :hourglass_flowing_sand:  |    |   |    |   |   |
-| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark: | :white_check_mark: |    |   |    |   |   |
+| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |    |   |   |
 | 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 | :white_check_mark: | :white_check_mark: |    |   |    |   |   |
 | 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  | :white_check_mark:  | :white_check_mark:  |  :hourglass_flowing_sand:  |   |    |   |   |
 | 24  | Rozhin Yasaei |  |   |   |    |   |    |   |   |
