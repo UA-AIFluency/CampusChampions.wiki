@@ -18,7 +18,7 @@
 | # | Name | Your Github repo URL | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project URL |
 | :--: | :-- | :-- | :--: | :--: | :--: |  :--: | :--: | :--: | :-- | 
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: |  |  |   | :construction:  | 
-| 1 | Adam  Ragan Amodeo | https://github.com/adamraganamodeo/AICampusCohort |   |   |    |   |    |   |   |
+| 1 | Adam  Ragan Amodeo | https://github.com/adamraganamodeo/AICampusCohort | :white_check_mark:  | :white_check_mark:  |   :white_check_mark: |   |    |   |   |
 | 2 | Aneta Kielar | https://github.com/akielar165/AICampusChapions | [:white_check_mark:](https://github.com/akielar165/AICampusChapions/wiki) |:white_check_mark: | :white_check_mark: |   |    |   |   |
 | 3 | Brett Ratchford | https://github.com/Brett-Ratchford/AICampusChampion  | :white_check_mark: | :hourglass_flowing_sand:  | :white_check_mark:   |   |    |   |   |
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |   | :x: |[[| [ |
