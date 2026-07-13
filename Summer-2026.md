@@ -32,7 +32,7 @@
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |  ✔️  |  ✔️  | 💯    |   |    |   |   |
 | 13 | Katy Prudic |https://github.com/klprudic/AICampusChampions2026 | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-2-%E2%80%90-Generative-AI) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-3-%E2%80%90-AI-For-Productivity) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-4-%E2%80%90-Critical-Thinking-About-AI) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-5-%E2%80%90-AI-Governance) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-6-%E2%80%90-AI-Campus-Champion-Project)|[:art: ](https://github.com/klprudic/AICampusChampions2026/wiki/Capstone-Project)   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |  :white_check_mark: |  :white_check_mark:  |   |    |   |   |
-| 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions | :white_check_mark:   | :white_check_mark:   |:white_check_mark:    | :hourglass_flowing_sand:    |    |   |   |
+| 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions **(Page missing)** | :white_check_mark:   | :white_check_mark:   |:white_check_mark:    | :hourglass_flowing_sand:    |    |   |   |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions | :white_check_mark: | :white_check_mark:  |  :white_check_mark:  |  :hourglass_flowing_sand: |    |   |   |
 | 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki   | :white_check_mark:  | :hourglass_flowing_sand:  |  
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions |  :white_check_mark:   | :hourglass_flowing_sand:  |  :x:  |   |    |   |   | 
@@ -41,7 +41,7 @@
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: | :construction: |    |   |   |
 | 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :construction: |    |   |   |
 | 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  | :white_check_mark:  | :white_check_mark:  |  :white_check_mark:  | :hourglass_flowing_sand:  |    |   |   |
-| 24  | Rozhin Yasaei |  |   |   |    |   |    |   |   |
+| 24  | Rozhin Yasaei | **(Page missing)** |   |   |    |   |    |   |   |
 | 25 | SaiRupa (Rupa)  Murali | https://github.com/rupamurali1/AICampusChampions |:white_check_mark:   | :white_check_mark:  |  :white_check_mark:  |:hourglass_flowing_sand:   |    |   |   |
 | 26 | Sam  Rathke | https://github.com/SamR-AZ/AI_Campus_Champions   | :white_check_mark:  | :white_check_mark:   |  :white_check_mark:  | :white_check_mark:  |  :white_check_mark:  | :white_check_mark:   |   |
 | 27 | Teresa Cortéz | https://github.com/TeresaCortezMPH/AICampusChampionsCALESASEMS/tree/main | :white_check_mark:  |  :hourglass_flowing_sand:  |   :x: | :x:  |    |   |   |
