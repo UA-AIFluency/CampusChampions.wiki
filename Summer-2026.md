@@ -34,7 +34,7 @@
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |  :white_check_mark: |  :white_check_mark:  |   |    |   |   |
 | 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions **(Page missing)** | :white_check_mark:   | :white_check_mark:   |:white_check_mark:    | :hourglass_flowing_sand:    |    |   |   |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions | :white_check_mark: | :white_check_mark:  |  :white_check_mark:  |  :hourglass_flowing_sand: |    |   |   |
-| 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki **(Page missing)**  | :white_check_mark:  | :hourglass_flowing_sand:  |  
+| 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  | :white_check_mark:  | :hourglass_flowing_sand:  |  
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: |  :white_check_mark: |:hourglass_flowing_sand: |  :x:  | 
 | 19 | Patrick  Maes | https://github.com/pwmaes123/AICampusChampions | :white_check_mark:  |  :hourglass_flowing_sand: | :x:   | :x:  | :x:   | :x:   |   |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort.git | :white_check_mark:  | :hourglass_flowing_sand:  |    |   |    |   |   |
