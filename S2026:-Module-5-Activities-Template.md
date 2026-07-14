@@ -1,4 +1,4 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 4. 
+## A template to be copied to your Github wiki and filled out along your activities of Module 5. 
 
 **Please feel free to customize it.**
 
@@ -16,8 +16,6 @@
 
 ```
 ## AI Governance, Policy, and Responsible Use at the University
-
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Governance_Student_Revision_Notes.png" width=1000>
 
 ***
 
@@ -432,8 +430,6 @@ content to revisit before the next synchronous session.
 </details>
 
 ## AI Governance, Policy, and Responsible Use at the University
-
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Governance_Student_Revision_Notes.png" width=1000>
 
 ***
 
