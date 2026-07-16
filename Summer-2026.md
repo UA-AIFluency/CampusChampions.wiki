@@ -26,7 +26,7 @@
 | 6 | Elias  Ortega | https://github.com/eliasortega-glitch |  :+1: |:+1:   |:+1:    |   |    |   |   |
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki |:white_check_mark:| :white_check_mark:|:white_check_mark:|:construction:|    |   | :construction:|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:| :white_check_mark: |  :white_check_mark:  | :white_check_mark: |    |   |   |
-| 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :construction: |   |
+| 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Capstone](https://github.com/accesswatch/glow-accessibility-champion-lab/tree/main/06-module-campus-champion) |
 | 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki **(Page missing)** |  :white_check_mark: | :white_check_mark:  | :hourglass_flowing_sand:   |   |    |   |   |
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: |    |   |   |
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |  ✔️  |  🔑   | 💯    | 🥇   |    |   |   |
