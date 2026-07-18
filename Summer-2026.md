@@ -19,7 +19,7 @@
 | :--: | :-- | :-- | :--: | :--: | :--: |  :--: | :--: | :--: | :-- | 
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: |  |  |   | :construction:  | 
 | 1 | Adam  Ragan Amodeo | https://github.com/adamraganamodeo/AICampusCohort | :white_check_mark:  | :white_check_mark:  |   :white_check_mark: |   |    |   |   |
-| 2 | Aneta Kielar | https://github.com/akielar165/AICampusChapions **(Page missing)** | [:white_check_mark:](https://github.com/akielar165/AICampusChapions/wiki) |:white_check_mark: | :white_check_mark: |   |    |   |   |
+| 2 | Aneta Kielar | https://github.com/akielar165/AICampusChapions  | [:white_check_mark:](https://github.com/akielar165/AICampusChapions/wiki) |:white_check_mark: | :white_check_mark: |   |    |   |   |
 | 3 | Brett Ratchford | https://github.com/Brett-Ratchford/AICampusChampion  | :white_check_mark: | :hourglass_flowing_sand:  | :white_check_mark:   |   |    |   |   |
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: |  |[[| [ |
 | 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |  :white_check_mark: |  :white_check_mark:  | :white_check_mark:   | :white_check_mark:   |   |   |
@@ -27,12 +27,12 @@
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki |:white_check_mark:| :white_check_mark:|:white_check_mark:|:construction:|    |   | :construction:|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:| :white_check_mark: |  :white_check_mark:  | :white_check_mark: |    |   |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Capstone](https://github.com/accesswatch/glow-accessibility-champion-lab/tree/main/06-module-campus-champion) |
-| 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki **(Page missing)** |  :white_check_mark: | :white_check_mark:  | :hourglass_flowing_sand:   |   |    |   |   |
+| 10 | Jeff (Jiewei) Yu | https://github.com/jieweiyu-ua/AICampusChampions/wiki  |  :white_check_mark: | :white_check_mark:  | :hourglass_flowing_sand:   |   |    |   |   |
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: |    |   |   |
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |  ✔️  |  🔑   | 💯    | 🥇   | 💾     |   |   |
 | 13 | Katy Prudic |https://github.com/klprudic/AICampusChampions2026 | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-2-%E2%80%90-Generative-AI) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-3-%E2%80%90-AI-For-Productivity) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-4-%E2%80%90-Critical-Thinking-About-AI) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-5-%E2%80%90-AI-Governance) | [:white_check_mark:](https://github.com/klprudic/AICampusChampions2026/wiki/Module-6-%E2%80%90-AI-Campus-Champion-Project)|[:art: ](https://github.com/klprudic/AICampusChampions2026/wiki/Capstone-Project)   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | :white_check_mark:  |  :white_check_mark: |  :white_check_mark:  | :white_check_mark:  |    |   |   |
-| 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions **(Page missing)** | :white_check_mark:   | :white_check_mark:   |:white_check_mark:    | :hourglass_flowing_sand:    |    |   |   |
+| 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions  | :white_check_mark:   | :white_check_mark:   |:white_check_mark:    | :hourglass_flowing_sand:    |    |   |   |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions | :white_check_mark: | :white_check_mark:  |  :white_check_mark:  |  :hourglass_flowing_sand: |    |   |   |
 | 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  | :white_check_mark:  | :hourglass_flowing_sand:  |  
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: |  :white_check_mark: |:hourglass_flowing_sand: |  :x:  | 
