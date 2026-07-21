@@ -394,14 +394,14 @@ version you could say in 30 seconds to a provost in an elevator.
 * Review your Reflection Journal entries from all five prior modules — they contain the raw material for your 90-day plan.
 * Identify one specific colleague you could realistically collaborate with on your initiative — you will name them in Task 4.
 
-## 3. Learning Objectives for This Module
+## Learning Objectives for This Module
 1. Design an original AI adoption initiative using a seven-section canvas, grounded in evidence from across the workshop.
 2. Produce a professional stakeholder communication that introduces the initiative to a skeptical but open-minded colleague, demonstrating the ability to translate technical knowledge into institutional language.
 3. Provide structured, evidence-grounded peer review of one peer's initiative design using a four-dimension rubric — developing the reciprocal feedback skills essential to AI Champion practice.
 4. Formulate a specific, achievable 90-day AI Campus Champion action plan with named collaborators, milestones, and barrier-response strategies.
 5. Revise your Module 1 concept map to document learning trajectory across the full six- week workshop — serving as the primary metacognitive self-assessment artifact of the program.
 
-## 4. What Is Expected from Participants
+## What Is Expected from Participants
 The Capstone is organized into four interrelated tasks completed during Module 6's three hours of self-paced work. Each task builds directly on prior module outputs — you are not starting from scratch, but synthesizing work you have already done. Plan accordingly.
 
 
