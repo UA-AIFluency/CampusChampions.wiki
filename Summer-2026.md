@@ -35,7 +35,7 @@
 | 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions  | :white_check_mark:   | :white_check_mark:   |:white_check_mark:    | :hourglass_flowing_sand:    |    |   |   |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions | :white_check_mark: | :white_check_mark:  |  :white_check_mark:  | :white_check_mark:  |:white_check_mark:    | :hourglass_flowing_sand:  |   |
 | 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  | :white_check_mark:  | :hourglass_flowing_sand:  |  
-| 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: |  :white_check_mark: |:hourglass_flowing_sand: |  :x:  | 
+| 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: |  :white_check_mark: |:white_check_mark:|:white_check_mark:| [Capstone] (https://github.com/MargieArnett/AICampusChampions/wiki/Mod-6:-Capstone,-90%E2%80%90Day-Action-Plan)
 | 19 | Patrick  Maes | https://github.com/pwmaes123/AICampusChampions | :white_check_mark:  |  :hourglass_flowing_sand: | :x:   | :x:  | :x:   | :x:   |   |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort.git | :white_check_mark:  | :white_check_mark:  |  :hourglass_flowing_sand:  |   |    |   |   |
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |
