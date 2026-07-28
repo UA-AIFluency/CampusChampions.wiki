@@ -38,7 +38,7 @@
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: |  :white_check_mark: |:white_check_mark:|:white_check_mark:|  [Capstone] (https://github.com/MargieArnett/AICampusChampions/wiki/Mod-6:-Capstone,-90%E2%80%90Day-Action-Plan)  |
 | 19 | Patrick  Maes | https://github.com/pwmaes123/AICampusChampions | :white_check_mark:  |  :hourglass_flowing_sand: | :x:   | :x:  | :x:   | :x:   |   |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort.git | :white_check_mark:  | :white_check_mark:  |  :hourglass_flowing_sand:  |   |    |   |   |
-| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Capstone_Project](https://github.com/randiw-AZ/AICampusChampions/blob/main/Docs/Weinstein_AI_Adoption_Initiative_Design_Canvas.md)
 | 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |   |
 | 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  | :white_check_mark:  | :white_check_mark:  |  :white_check_mark:  | :white_check_mark:  |  :white_check_mark:  |   |   |
 | 24  | Rozhin Yasaei | https://github.com/RozhinYs/AI-Champion-Yasaei |  :white_check_mark:  |  :white_check_mark:  |  :white_check_mark:   |  :white_check_mark:  |  :white_check_mark:  |   |   |
