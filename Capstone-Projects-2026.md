@@ -29,7 +29,7 @@
 | 10 | Jeff (Jiewei) Yu | https://github.com/jeffyu-DRSOA/AICampusChampions/wiki  |     | 
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki |   |
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |    |
-| 13 | Katy Prudic | https://github.com/klprudic/AICampusChampions2026 |[Capstone(https://github.com/klprudic/AICampusChampions2026/wiki/Capstone-Project)   |
+| 13 | Katy Prudic | https://github.com/klprudic/AICampusChampions2026 |[Capstone](https://github.com/klprudic/AICampusChampions2026/wiki/Capstone-Project)   |
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ |  |
 | 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions  |  |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions |   |
