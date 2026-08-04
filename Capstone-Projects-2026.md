@@ -23,7 +23,7 @@
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 |[Capstone](https://github.com/djjohnson-ua/AICampusChampionsSummer2026/wiki) |
 | 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |   [Capstone](https://github.com/UA-AIFluency/CampusChampions/blob/main/CapstoneProjects2026/DebGorombei_90.day.plan.07.25.2026.submit.pdf) |
 | 6 | Elias  Ortega | https://github.com/eliasortega-glitch |   [Capstone](https://github.com/UA-AI2S/AI-Champions/discussions/37#discussioncomment-17816426)   |
-| 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki | [3 Capstone projects](https://github.com/ginajones123/AICampusChampions/wiki/Three-Capstone-Projects)|
+| 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki | [3 Capstone projects](https://github.com/ginajones123/AICampusChampions/wiki/Three-Capstone-Projects-‐-Update)|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ |  [Capstone](https://github.com/accesswatch/glow-accessibility-champion-lab/tree/main/06-module-campus-champion) |
 | 10 | Jeff (Jiewei) Yu | https://github.com/jeffyu-DRSOA/AICampusChampions/wiki  |     | 
