@@ -20,8 +20,8 @@
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :construction:  | 
 | 1 | Adam  Ragan Amodeo | https://github.com/adamraganamodeo/AICampusCohort |    |
 | 2 | Aneta Kielar | https://github.com/akielar165/AICampusChapions  |    |
-| 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 |[Project](https://github.com/djjohnson-ua/AICampusChampionsSummer2026/wiki) |
-| 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |   [Capstone] (https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Module-6-%E2%80%90-90-Day-Plan) |
+| 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 |[Capstone](https://github.com/djjohnson-ua/AICampusChampionsSummer2026/wiki) |
+| 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |   [Capstone](https://github.com/UA-AIFluency/CampusChampions/blob/main/CapstoneProjects2026/DebGorombei_90.day.plan.07.25.2026.submit.pdf) |
 | 6 | Elias  Ortega | https://github.com/eliasortega-glitch |   [Capstone](https://github.com/UA-AI2S/AI-Champions/discussions/37#discussioncomment-17816426)   |
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki | [3 Capstone projects](https://github.com/ginajones123/AICampusChampions/wiki/Three-Capstone-Projects)|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |   |
@@ -36,7 +36,7 @@
 | 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  |
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions/wiki/ | [Capstone](https://github.com/MargieArnett/AICampusChampions/wiki/Mod-6:-Capstone,-90%E2%80%90Day-Action-Plan)  |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort |   |
-| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions |  [Capstone_Project](https://github.com/randiw-AZ/AICampusChampions/blob/main/Docs/Weinstein_AI_Adoption_Initiative_Design_Canvas.md) |
+| 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions |  [Capstone](https://github.com/randiw-AZ/AICampusChampions/blob/main/Docs/Weinstein_AI_Adoption_Initiative_Design_Canvas.md) |
 | 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 |  |
 | 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  |  [draft](https://docs.google.com/document/d/1vlO0jy1Lxj8iIHUtX6BaTlM3UPRDv8CQNNBxyIUGKd0/edit?usp=sharing)  |
 | 24  | Rozhin Yasaei | https://github.com/RozhinYs/AI-Champion-Yasaei |    |
