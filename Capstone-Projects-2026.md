@@ -30,7 +30,7 @@
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki |   |
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |    |
 | 13 | Katy Prudic | https://github.com/klprudic/AICampusChampions2026 |[Capstone](https://github.com/klprudic/AICampusChampions2026/wiki/Capstone-Project)   |
-| 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ |  |
+| 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | [Captstone] (https://docs.google.com/document/d/1UC32iEnnKV_2qWoU7Qp4Oh-ox3EaokUvz5MwAebx6nM/edit?usp=drive_link) |
 | 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions  |  |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions |   |
 | 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  |
