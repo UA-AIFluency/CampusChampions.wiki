@@ -18,7 +18,6 @@
 | # | Name | Your Github repo URL | Capstone project URL |
 | :--: | :-- | :-- | :--: | 
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :construction:  | 
-| 1 | Adam  Ragan Amodeo | https://github.com/adamraganamodeo/AICampusCohort |    |
 | 2 | Aneta Kielar |   |  [Capstone](https://github.com/UA-AIFluency/CampusChampions/blob/main/CapstoneProjects2026/AnetaAkielar_Module%206_%20Capstone%20Project%20Canvas%20%C2%B7%20akielar2026_CampusChapions2026%20Wiki-PDF.pdf)  |
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 |[Capstone](https://github.com/djjohnson-ua/AICampusChampionsSummer2026/wiki) |
 | 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |   [Capstone](https://github.com/UA-AIFluency/CampusChampions/blob/main/CapstoneProjects2026/DebGorombei_90.day.plan.07.25.2026.submit.pdf) |
