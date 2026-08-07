@@ -39,7 +39,7 @@
 | 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 |  |
 | 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  |  [draft](https://docs.google.com/document/d/1vlO0jy1Lxj8iIHUtX6BaTlM3UPRDv8CQNNBxyIUGKd0/edit?usp=sharing)  |
 | 24  | Rozhin Yasaei | https://github.com/RozhinYs/AI-Champion-Yasaei |    |
-| 25 | SaiRupa (Rupa)  Murali | https://github.com/rupamurali1/AICampusChampions |  |
+| 25 | SaiRupa (Rupa)  Murali | https://github.com/rupamurali1/AICampusChampions | [Capstone](https://github.com/rupamurali1/AICampusChampions/wiki/Module-6:-Capstone-Project) |
 | 26 | Sam  Rathke | https://github.com/SamR-AZ/AI_Campus_Champions   |   |
 | 27 | Teresa Cortéz | https://github.com/TeresaCortezMPH/AICampusChampionsCALESASEMS |   |
 
