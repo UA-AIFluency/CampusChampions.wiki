@@ -20,7 +20,7 @@
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :construction:  | 
 | 2 | Aneta Kielar | https://github.com/akielar165/AICampusChampions/wiki |  [Capstone](https://github.com/UA-AIFluency/CampusChampions/blob/main/CapstoneProjects2026/AnetaAkielar_Module%206_%20Capstone%20Project%20Canvas%20%C2%B7%20akielar2026_CampusChapions2026%20Wiki-PDF.pdf) [Capstone2](https://github.com/akielar165/AICampusChampions/wiki/Module-6:-Capstone-Project-Canvas) |
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 |[Capstone](https://github.com/djjohnson-ua/AICampusChampionsSummer2026/wiki) |
-| 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |   [Capstone](https://github.com/UA-AIFluency/CampusChampions/blob/main/CapstoneProjects2026/DebGorombei_90.day.plan.07.25.2026.submit.pdf) |
+| 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |   [Capstone Projects x 4](https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Capstone-Projects-x-4) |
 | 6 | Elias  Ortega | https://github.com/eliasortega-glitch |   [Capstone](https://github.com/UA-AI2S/AI-Champions/discussions/37#discussioncomment-17816426)   |
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki | [3 Capstone projects](https://github.com/ginajones123/AICampusChampions/wiki/Three-Capstone-Projects-‐-Update)|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |   |
