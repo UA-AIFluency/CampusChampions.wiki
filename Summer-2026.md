@@ -24,16 +24,7 @@
 | 2 | Aneta Kielar |https://github.com/akielar165/AICampusChampions/wiki| [:white_check_mark:](https://github.com/akielar165/AICampusChapions/wiki) |:white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: [Capstone](https://github.com/akielar165/AICampusChampions/wiki/Module-6:-Capstone-Project-Canvas) |
 | 3 | Brett Ratchford | https://github.com/Brett-Ratchford/AICampusChampion  | :white_check_mark: | :hourglass_flowing_sand:  | :white_check_mark:   |   |    |   |   |
 | 4 | Daniel  Johnson | https://github.com/djjohnson-ua/AICampusChampionsSummer2026 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [:white_check_mark:](https://github.com/djjohnson-ua/AICampusChampionsSummer2026/wiki) |
-| 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |  :white_check_mark: |  :white_check_mark:  | :white_check_mark:   | :white_check_mark:   | :white_check_mark:  | :white_check_mark:   |:white_check_mark: [Capstone] Capstone # 1 - AI policy development and AI Literacy https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Capstone-project-%23-1
-
-
-Capstone # 2 Informatics and AI Course  https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Capstone-project-%23-2-Informatics-and-AI-course
-
-Capstone # 3 AI Certificate Courses  [https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Capstone-%23-3-AI-Certificate-Courses](https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Capstone-project-%23-3-AI-Certificate-Courses)
-
-
-
-Capstone # 4 Emmons Award Leveraging Artificial Intelligence for Rural Wound Care  https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki/Capstone-project-%23-4-Emmons-Award-Leveraging-Artificial-Intelligence-for-Rural-Wound-Care
+| 5  | Deb Gorombei | https://github.com/dgorombei/U-of-A-AI-Campus-Champion/wiki   |  :white_check_mark: |  :white_check_mark:  | :white_check_mark:   | :white_check_mark:   | :white_check_mark:  | :white_check_mark:   |:white_check_mark: [Capstone] 
 | 6 | Elias  Ortega | https://github.com/eliasortega-glitch |  :+1: |:+1:   |:+1:    |:+1:   |  👍   | 👍   |https://github.com/UA-AI2S/AI-Champions/discussions/37#discussioncomment-17816426   |
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki |:white_check_mark:| :white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:| [3 Capstone projects](https://github.com/ginajones123/AICampusChampions/wiki/Three-Capstone-Projects-‐-Update)|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |:white_check_mark:| :white_check_mark: |  :white_check_mark:  | :white_check_mark: |  :white_check_mark:  |   |   |
