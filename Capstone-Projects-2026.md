@@ -25,7 +25,7 @@
 | 7 | Gina  Jones | https://github.com/ginajones123/AICampusChampions/wiki | [3 Capstone projects](https://github.com/ginajones123/AICampusChampions/wiki/Three-Capstone-Projects-‐-Update)|
 | 8 | Grant Batchelder | https://github.com/gbatchelder/AICampusChampionsBatchelder |   |
 | 9 | Jeff Bishop | https://github.com/accesswatch/glow-accessibility-champion-lab/ |  [Capstone](https://github.com/accesswatch/glow-accessibility-champion-lab/tree/main/06-module-campus-champion) |
-| 10 | Jeff (Jiewei) Yu | https://github.com/jeffyu-DRSOA/AICampusChampions/wiki  |     | 
+| 10 | Jeff (Jiewei) Yu | https://github.com/jeffyu-DRSOA/AICampusChampions/wiki  |   [Capital Project Jeff Yu](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/f36203d2ac216aa55cfb29b23febff10aaf69e24/docs/Capstone_Project_Jeff_Yu_2026.pdf)  | 
 | 11 | Jerry Ford |  https://github.com/JerryF123/images/wiki |   |
 | 12 | Jonathan Tullis |https://github.com/jtullis1/AICampusChamp  |    |
 | 13 | Katy Prudic | https://github.com/klprudic/AICampusChampions2026 |[Capstone](https://github.com/klprudic/AICampusChampions2026/wiki/Capstone-Project)   |
