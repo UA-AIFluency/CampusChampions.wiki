@@ -32,7 +32,7 @@
 | 14 | Kristen Chorba |  https://github.com/kchorba/AICampusChampions/ | [Capstone](https://docs.google.com/document/d/1UC32iEnnKV_2qWoU7Qp4Oh-ox3EaokUvz5MwAebx6nM/edit?usp=drive_link) |
 | 15 | Laurie  Sheldon | https://github.com/lcsheldon/AICampusChampions  |  |
 | 16 | Liang  Zhang | https://github.com/lz356/AICampusChampions |   |
-| 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  |
+| 17 | Lin  Zhang |  https://github.com/lzlikecats/AICampusChampions2026/wiki  | [Capstone](https://github.com/lzlikecats/AICampusChampions2026/wiki/Capstone-Projects:-AI-Throughout-the-Assessment-Cycle) |
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions/wiki/ | [Capstone](https://github.com/MargieArnett/AICampusChampions/wiki/Mod-6:-Capstone,-90%E2%80%90Day-Action-Plan)  |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort |   |
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions |  [Capstone](https://github.com/randiw-AZ/AICampusChampions/blob/main/Docs/Weinstein_AI_Adoption_Initiative_Design_Canvas.md) |
