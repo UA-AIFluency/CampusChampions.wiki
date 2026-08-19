@@ -36,7 +36,7 @@
 | 18 | Margie Arnett | https://github.com/MargieArnett/AICampusChampions/wiki/ | [Capstone](https://github.com/MargieArnett/AICampusChampions/wiki/Mod-6:-Capstone,-90%E2%80%90Day-Action-Plan)  |
 | 20 | Priscila Ledezma | https://github.com/pledezma-design/AICampusChampionsCohort | [Capstone](https://docs.google.com/document/d/1sY_niFkHCW8kkqCkBa_5twpGwuY070Iq5P2uD9w9Iu4/edit?tab=t.0#heading=h.fd7fez97rjb)  |
 | 21 | Randi Weinstein | https://github.com/randiw-AZ/AICampusChampions |  [Capstone](https://github.com/randiw-AZ/AICampusChampions/blob/main/Docs/Weinstein_AI_Adoption_Initiative_Design_Canvas.md) |
-| 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 |  |
+| 22 | Rey  Granillo | https://github.com/reyg3/AICampusChampions26 | [Capstone](https://github.com/reyg3/AICampusChampions26/blob/main/Capstone_Tumamoc_Thermograph_Digitization.md) |
 | 23| Rivka Fidel | https://github.com/rivkabfidel/ai_campus_champions  |  [draft](https://docs.google.com/document/d/1vlO0jy1Lxj8iIHUtX6BaTlM3UPRDv8CQNNBxyIUGKd0/edit?usp=sharing)  |
 | 24  | Rozhin Yasaei | https://github.com/RozhinYs/AI-Champion-Yasaei |    |
 | 25 | SaiRupa (Rupa)  Murali | https://github.com/rupamurali1/AICampusChampions | [Capstone](https://github.com/rupamurali1/AICampusChampions/wiki/Module-6:-Capstone-Project) |
